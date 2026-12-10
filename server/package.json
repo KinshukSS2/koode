@@ -1,0 +1,13 @@
+{
+  "name": "koode-server",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "engines": { "node": ">=22.13" },
+  "scripts": {
+    "start": "node index.js",
+    "demo": "node index.js --demo",
+    "test": "node --test",
+    "roads": "node update-roads.js"
+  }
+}
