@@ -1,0 +1,30 @@
+{
+  "expo": {
+    "name": "Koode",
+    "slug": "koode",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "automatic",
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.koode.app"
+    },
+    "android": {
+      "adaptiveIcon": {
+        "backgroundColor": "#2B1748",
+        "foregroundImage": "./assets/android-icon-foreground.png",
+        "monochromeImage": "./assets/android-icon-monochrome.png"
+      },
+      "predictiveBackGestureEnabled": false,
+      "package": "com.koode.app"
+    },
+    "web": {
+      "favicon": "./assets/favicon.png"
+    },
+    "scheme": "koode",
+    "plugins": [
+      "expo-notifications"
+    ]
+  }
+}
