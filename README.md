@@ -1,6 +1,13 @@
-# Koode
+<p align="center">
+  <img src="docs/banner.png" alt="Koode: a snake boat and a houseboat on the Kerala backwaters at sunset, framed by coconut palms" width="100%">
+</p>
 
-**Share a cab from the airport or station with someone going your way.**
+# Koode 🌴
+
+**Share a cab from the airport or station with someone going your way.** Made for Kerala. 🛶
+
+Rides start from Kochi airport, Ernakulam Junction and Thrissur railway station, and go to 28 areas from Palakkad to
+Alappuzha.
 
 Koode (കൂടെ, Malayalam for "together") matches travellers in Kerala who arrive at around the same time and are
 heading in the same direction. They meet, take one cab, and split the fare fairly by distance.
@@ -86,6 +93,7 @@ cd app && npm run check
 app/               Mobile app
   src/             Screens, shared components and API client
   src/demo/        Browser demo that runs without a server
+docs/              Images for this page
 server/            API, matching and fare logic
   app.js           API routes
   logic.js         Matching and fare split
